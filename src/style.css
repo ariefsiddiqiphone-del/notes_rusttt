@@ -1,0 +1,39 @@
+:root{--kertas:#f6f4ef;--putih:#fffefb;--tinta:#1d2126;--redup:#6b6a65;--garis:#dcd8ce;--biru:#1f4e8c;--merah:#a8321f}
+*{box-sizing:border-box;margin:0}
+body{display:flex;height:100vh;background:var(--kertas);color:var(--tinta);font:14px/1.5 "Segoe UI",sans-serif}
+#main{display:flex;width:100%}
+aside{width:190px;padding:22px 14px;border-right:1px solid var(--garis);display:flex;flex-direction:column;gap:2px}
+h1{font:700 28px/1 Georgia,serif;color:var(--biru);margin:0 8px 24px}
+h1 span{display:block;font:400 13px "Segoe UI",sans-serif;color:var(--redup);margin-top:4px}
+.bawah{margin-top:auto;display:flex;flex-direction:column}
+main{flex:1;overflow:auto;padding:22px 28px}
+button,a,input{font:inherit;color:inherit}
+button,.aksi a{border:1px solid var(--garis);background:var(--putih);border-radius:4px;padding:5px 11px;cursor:pointer;text-decoration:none}
+button.nav{border:0;background:none;text-align:left;padding:7px 8px}
+button.nav.on{background:#e9e5da;font-weight:600}
+button.utama{background:var(--biru);border-color:var(--biru);color:#fff}
+.bahaya{color:var(--merah);margin-left:auto}
+:focus-visible{outline:2px solid var(--biru);outline-offset:1px}
+header{display:flex;gap:10px;margin-bottom:16px}
+input{width:100%;padding:7px 10px;border:1px solid var(--garis);border-radius:4px;background:var(--putih)}
+header button{white-space:nowrap}
+article{display:flex;gap:16px;padding:16px 4px;border-top:1px solid var(--garis)}
+.no{width:66px;font:12px Consolas,monospace;color:var(--redup);padding-top:4px}
+.isi{flex:1}
+h2{font:600 17px Georgia,serif}
+em{font:600 12px "Segoe UI",sans-serif;color:var(--merah);margin-left:8px}
+.dev,small{color:var(--redup)}
+.aksi{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
+.kanan{display:flex;flex-direction:column;align-items:flex-end;min-width:140px}
+.status{font-weight:600;color:var(--redup)}
+.s1{color:var(--biru)}.s2{color:#2c6a3f}.s4,.telat{color:var(--merah)}
+.kosong{color:var(--redup);padding:40px 0}
+.tirai{position:fixed;inset:0;background:#1d212666;display:flex;justify-content:flex-end}
+.lembar{width:380px;overflow:auto;background:var(--kertas);padding:22px}
+label{display:block;margin-top:10px;font-size:12px;color:var(--redup)}
+label input{display:block;margin-top:3px;font-size:14px;color:var(--tinta)}
+.cek input{display:inline;width:auto;margin-right:6px}
+.total{font:700 32px Georgia,serif;margin:6px 0 18px}
+table{width:100%;border-collapse:collapse}
+td{padding:9px 4px;border-top:1px solid var(--garis)}
+td:last-child{text-align:right;font-weight:600}

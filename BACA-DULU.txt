@@ -1,0 +1,7 @@
+Cara build di Windows:
+1. Pasang Rust dari https://rustup.rs (beserta Visual Studio C++ Build Tools).
+2. Buka terminal di folder ini, jalankan: cargo run
+3. Untuk file jadi: cargo build --release  (hasil di target\release\aa-service-notes.exe)
+
+Belum dipindahkan: menu Utang, tombol keluhan cepat, target harian, tutup saldo.
+Jangan hapus aplikasi lama. Backup lama hanya berisi data servisan, data utang tidak ikut.
